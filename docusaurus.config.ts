@@ -16,7 +16,7 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://www.sofia.intuition.box',
+  url: 'https://sofia.intuition.box',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
@@ -77,9 +77,20 @@ const config: Config = {
     navbar: {
       logo: {
         alt: 'Sofia Chronicles Logo',
-        src: 'img/Sofia_Chronicles.png',
+        src: 'img/sofiaLogo.png',
       },
-      items: [],
+      items: [
+        {
+          to: '/blog',
+          label: 'Sofia Chronicles',
+          position: 'right',
+        },
+        {
+          to: '/light-paper',
+          label: 'Light Paper',
+          position: 'right',
+        },
+      ],
     },
     footer: {
       style: 'dark',

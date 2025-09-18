@@ -18,13 +18,14 @@
   --ifm-color-primary-lightest: #666666;
   --ifm-code-font-size: 95%;
   --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
-  --ifm-background-color: #CCCCCC;
-  --ifm-background-surface-color: url('/img/BackgroundChronicles.png');
+  --ifm-background-color: transparent;
+  --ifm-background-surface-color: transparent;
   --ifm-navbar-background-color: transparent;
   --ifm-color-content: #02000B;
-  --ifm-color-content-secondary: #0200B;
+  --ifm-color-content-secondary: #02000B;
   --ifm-link-color: #02000B;
   --ifm-link-hover-color: #02000B;
+  --ifm-font-color-base: #02000B;
   --ifm-font-family-base: 'Overpass Mono', monospace;
   --ifm-heading-font-family: 'Overpass Mono', monospace;
 }
@@ -205,4 +206,116 @@ html[data-theme] .toggle_node_modules-\@docusaurus-theme-classic-lib-theme-Color
 .footer .footer__link-item:hover {
   text-decoration: none !important;
   color: #02000B !important;
+}
+
+/* Global text color overrides */
+body, html {
+  color: #02000B !important;
+}
+
+* {
+  color: #02000B !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #02000B !important;
+}
+
+p, span, div {
+  color: #02000B !important;
+}
+
+.hero__title, .hero__subtitle {
+  color: #02000B !important;
+}
+
+/* Navbar Blog link positioning */
+.navbar__items--right .navbar__item {
+  align-self: flex-end;
+  margin-bottom: 0.5rem;
+}
+
+/* Removed all scroll and text animations */
+
+/* Smooth scrolling for better UX */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Button styling with higher specificity */
+a.button.button--primary.button--lg,
+.button.button--primary.button--lg {
+  color: white !important;
+  background-color: #02000B !important;
+  border-color: #02000B !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  pointer-events: auto !important;
+}
+
+a.button.button--primary.button--lg:hover,
+.button.button--primary.button--lg:hover,
+a.button.button--primary.button--lg:focus,
+.button.button--primary.button--lg:focus {
+  background-color: #333333 !important;
+  color: white !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 8px rgba(2, 0, 11, 0.2) !important;
+  text-decoration: none !important;
+}
+
+a.button.button--outline.button--primary.button--lg,
+.button.button--outline.button--primary.button--lg {
+  color: #02000B !important;
+  background-color: transparent !important;
+  border-color: #02000B !important;
+  text-decoration: none !important;
+  display: inline-block !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  pointer-events: auto !important;
+}
+
+a.button.button--outline.button--primary.button--lg:hover,
+.button.button--outline.button--primary.button--lg:hover,
+a.button.button--outline.button--primary.button--lg:focus,
+.button.button--outline.button--primary.button--lg:focus {
+  background-color: #02000B !important;
+  color: white !important;
+  border-color: #02000B !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 8px rgba(2, 0, 11, 0.2) !important;
+  text-decoration: none !important;
+}
+
+/* Content after logo effect */
+.content-after-logo {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1s ease, transform 1s ease;
+  transition-delay: 0.5s;
+}
+
+.content-after-logo.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Reduce motion for accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .scroll-section,
+  .animated-text,
+  .parallax-section {
+    transition: none !important;
+    transform: none !important;
+    animation: none !important;
+  }
+
+  .animated-text--split-words .split-word {
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
