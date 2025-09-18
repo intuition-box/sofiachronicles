@@ -6,11 +6,7 @@ title: The Story of Sofia
 
 authors: [Samuel, Maxime]
 
-tags: []
-
 ---
-
- 
 
 ## From Frustration to an Innovation
 
